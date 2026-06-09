@@ -1,0 +1,981 @@
+code,name,category,foil,owned
+FWC1,Official Emblem,Introduction,yes,no
+FWC2,Official Emblem,Introduction,yes,no
+FWC3,Official Mascots,Introduction,yes,no
+FWC4,Official Slogan,Introduction,yes,no
+FWC5,Official Ball,Introduction,yes,no
+FWC6,Canada - Host Countries & Cities,Introduction,yes,no
+FWC7,Mexico - Host Countries & Cities,Introduction,yes,no
+FWC8,USA - Host Countries & Cities,Introduction,yes,no
+FWC-TROPHY,World Cup Trophy (tap to mark — confirm album code),Introduction,yes,no
+MEX1,Team Logo,Mexico,yes,no
+MEX2,Luis Malagón,Mexico,no,no
+MEX3,Johan Vasquez,Mexico,no,no
+MEX4,Jorge Sánchez,Mexico,no,no
+MEX5,Cesar Montes,Mexico,no,no
+MEX6,Jesus Gallardo,Mexico,no,no
+MEX7,Israel Reyes,Mexico,no,no
+MEX8,Diego Lainez,Mexico,no,no
+MEX9,Carlos Rodriguez,Mexico,no,no
+MEX10,Edson Alvarez,Mexico,no,no
+MEX11,Orbelin Pineda,Mexico,no,no
+MEX12,Marcel Ruiz,Mexico,no,no
+MEX13,Team Photo,Mexico,no,no
+MEX14,Érick Sánchez,Mexico,no,no
+MEX15,Hirving Lozano,Mexico,no,no
+MEX16,Santiago Giménez,Mexico,no,no
+MEX17,Raúl Jiménez,Mexico,no,no
+MEX18,Alexis Vega,Mexico,no,no
+MEX19,Roberto Alvarado,Mexico,no,no
+MEX20,Cesar Huerta,Mexico,no,no
+RSA1,Team Logo,South Africa,yes,no
+RSA2,Ronwen Williams,South Africa,no,no
+RSA3,Sipho Chaine,South Africa,no,no
+RSA4,Aubrey Modiba,South Africa,no,no
+RSA5,Samukele Kabini,South Africa,no,no
+RSA6,Mbekezeli Mbokazi,South Africa,no,no
+RSA7,Khulumani Ndamane,South Africa,no,no
+RSA8,Siyabonga Ngezana,South Africa,no,no
+RSA9,Khuliso Mudau,South Africa,no,no
+RSA10,Nkosinathi Sibisi,South Africa,no,no
+RSA11,Teboho Mokoena,South Africa,no,no
+RSA12,Thalente Mbatha,South Africa,no,no
+RSA13,Team Photo,South Africa,no,no
+RSA14,Bathasi Aubaas,South Africa,no,no
+RSA15,Yaya Sithole,South Africa,no,no
+RSA16,Sipho Mbule,South Africa,no,no
+RSA17,Lyle Foster,South Africa,no,no
+RSA18,Iqraam Rayners,South Africa,no,no
+RSA19,Mohau Nkota,South Africa,no,no
+RSA20,Oswin Appollis,South Africa,no,no
+KOR1,Team Logo,South Korea,yes,no
+KOR2,Hyeon-woo Jo,South Korea,no,no
+KOR3,Seung-Gyu Kim,South Korea,no,no
+KOR4,Min-jae Kim,South Korea,no,no
+KOR5,Yu-min Cho,South Korea,no,no
+KOR6,Young-woo Seol,South Korea,no,no
+KOR7,Han-beom Lee,South Korea,no,no
+KOR8,Tae-seok Lee,South Korea,no,no
+KOR9,Myung-jae Lee,South Korea,no,no
+KOR10,Jae-sung Lee,South Korea,no,no
+KOR11,In-beom Hwang,South Korea,no,no
+KOR12,Kang-in Lee,South Korea,no,no
+KOR13,Team Photo,South Korea,no,no
+KOR14,Seung-ho Paik,South Korea,no,no
+KOR15,Jens Castrop,South Korea,no,no
+KOR16,Dongg-yeong Lee,South Korea,no,no
+KOR17,Gue-sung Cho,South Korea,no,no
+KOR18,Heung-min Son,South Korea,no,no
+KOR19,Hee-chan Hwang,South Korea,no,no
+KOR20,Hyeon-Gyu Oh,South Korea,no,no
+CZE1,Team Logo,Czechia,yes,no
+CZE2,Matej Kovar,Czechia,no,no
+CZE3,Jindrich Stanek,Czechia,no,no
+CZE4,Ladislav Krejci,Czechia,no,no
+CZE5,Vladimir Coufal,Czechia,no,no
+CZE6,Jaroslav Zeleny,Czechia,no,no
+CZE7,Tomas Holes,Czechia,no,no
+CZE8,David Zima,Czechia,no,no
+CZE9,Michal Sadilek,Czechia,no,no
+CZE10,Lukas Provod,Czechia,no,no
+CZE11,Lukas Cerv,Czechia,no,no
+CZE12,Tomas Soucek,Czechia,no,no
+CZE13,Team Photo,Czechia,no,no
+CZE14,Pavel Sulc,Czechia,no,no
+CZE15,Matej Vydra,Czechia,no,no
+CZE16,Vasil Kusej,Czechia,no,no
+CZE17,Tomas Chory,Czechia,no,no
+CZE18,Vaclav Cerny,Czechia,no,no
+CZE19,Adam Hlozek,Czechia,no,no
+CZE20,Patrik Schick,Czechia,no,no
+CAN1,Team Logo,Canada,yes,no
+CAN2,Dayne St.Clair,Canada,no,no
+CAN3,Alphonso Davies,Canada,no,no
+CAN4,Alistair Johnston,Canada,no,no
+CAN5,Samuel Adekugbe,Canada,no,no
+CAN6,Riche Larvea,Canada,no,no
+CAN7,Derek Cornelius,Canada,no,no
+CAN8,Moïse Bombito,Canada,no,no
+CAN9,Kamal Miller,Canada,no,no
+CAN10,Stephen Eustáquio,Canada,no,no
+CAN11,Ismaël Koné,Canada,no,no
+CAN12,Jonathan Osorio,Canada,no,no
+CAN13,Team Photo,Canada,no,no
+CAN14,Jacob Shaffelburg,Canada,no,no
+CAN15,Mathieu Choinière,Canada,no,no
+CAN16,Niko Sigur,Canada,no,no
+CAN17,Tajon Buchanan,Canada,no,no
+CAN18,Liam Millar,Canada,no,no
+CAN19,Cyle Larin,Canada,no,no
+CAN20,Jonathan David,Canada,no,no
+BIH1,Team Logo,Bosnia and Herzegovina,yes,no
+BIH2,Nikola Vasilj,Bosnia and Herzegovina,no,no
+BIH3,Amer Dedic,Bosnia and Herzegovina,no,no
+BIH4,Sead Kolasinac,Bosnia and Herzegovina,no,no
+BIH5,Tarik Muharemovic,Bosnia and Herzegovina,no,no
+BIH6,Nihad Mujakic,Bosnia and Herzegovina,no,no
+BIH7,Nikola Katic,Bosnia and Herzegovina,no,no
+BIH8,Amir Hadziahmetovic,Bosnia and Herzegovina,no,no
+BIH9,Benjamin Tahirovic,Bosnia and Herzegovina,no,no
+BIH10,Armin Gigovic,Bosnia and Herzegovina,no,no
+BIH11,Ivan Sunjic,Bosnia and Herzegovina,no,no
+BIH12,Ivan Basic,Bosnia and Herzegovina,no,no
+BIH13,Team Photo,Bosnia and Herzegovina,no,no
+BIH14,Dzenis Burnic,Bosnia and Herzegovina,no,no
+BIH15,Esmir Bajraktarevic,Bosnia and Herzegovina,no,no
+BIH16,Amar Memic,Bosnia and Herzegovina,no,no
+BIH17,Ermedin Demirovic,Bosnia and Herzegovina,no,no
+BIH18,Edin Dzeko,Bosnia and Herzegovina,no,no
+BIH19,Samed Bazdar,Bosnia and Herzegovina,no,no
+BIH20,Haris Tabakovic,Bosnia and Herzegovina,no,no
+QAT1,Team Logo,Qatar,yes,no
+QAT2,Meshaal Barsham,Qatar,no,no
+QAT3,Sultan Albrake,Qatar,no,no
+QAT4,Lucas Mendes,Qatar,no,no
+QAT5,Homam Ahmed,Qatar,no,no
+QAT6,Boualem Khoukhi,Qatar,no,no
+QAT7,Pedro Miguel,Qatar,no,no
+QAT8,Tarek Salman,Qatar,no,no
+QAT9,Mohamed Al-Mannai,Qatar,no,no
+QAT10,Karim Boudiaf,Qatar,no,no
+QAT11,Assim Madibo,Qatar,no,no
+QAT12,Ahmed Fatehi,Qatar,no,no
+QAT13,Team Photo,Qatar,no,no
+QAT14,Mohammed Waad,Qatar,no,no
+QAT15,Abdulaziz Hatem,Qatar,no,no
+QAT16,Hassan Al-Haydos,Qatar,no,no
+QAT17,Edmilson Junior,Qatar,no,no
+QAT18,Akram Hassan Afif,Qatar,no,no
+QAT19,Ahmed Al Ganehi,Qatar,no,no
+QAT20,Almoez Ali,Qatar,no,no
+SUI1,Team Logo,Switzerland,yes,no
+SUI2,Gregor Kobel,Switzerland,no,no
+SUI3,Yvon Mvogo,Switzerland,no,no
+SUI4,Manuel Akanji,Switzerland,no,no
+SUI5,Ricardo Rodriguez,Switzerland,no,no
+SUI6,Nico Elvedi,Switzerland,no,no
+SUI7,Aurèle Amenda,Switzerland,no,no
+SUI8,Silvan Widmer,Switzerland,no,no
+SUI9,Granit Xhaka,Switzerland,no,no
+SUI10,Denis Zakaria,Switzerland,no,no
+SUI11,Remo Freuler,Switzerland,no,no
+SUI12,Fabian Rieder,Switzerland,no,no
+SUI13,Team Photo,Switzerland,no,no
+SUI14,Ardon Jashari,Switzerland,no,no
+SUI15,Johan Manzambi,Switzerland,no,no
+SUI16,Michel Aebischer,Switzerland,no,no
+SUI17,Breel Embolo,Switzerland,no,no
+SUI18,Ruben Vargas,Switzerland,no,no
+SUI19,Dan Ndoye,Switzerland,no,no
+SUI20,Zeki Amdouni,Switzerland,no,no
+BRA1,Team Logo,Brazil,yes,no
+BRA2,Alisson,Brazil,no,no
+BRA3,Bento,Brazil,no,no
+BRA4,Marquinhos,Brazil,no,no
+BRA5,Éder Militão,Brazil,no,no
+BRA6,Gabriel Magalhães,Brazil,no,no
+BRA7,Danilo,Brazil,no,no
+BRA8,Wesley,Brazil,no,no
+BRA9,Lucas Paquetá,Brazil,no,no
+BRA10,Casemiro,Brazil,no,no
+BRA11,Bruno Guimarães,Brazil,no,no
+BRA12,Luiz Henrique,Brazil,no,no
+BRA13,Team Photo,Brazil,no,no
+BRA14,Vinicius Júnior,Brazil,no,no
+BRA15,Rodrygo,Brazil,no,no
+BRA16,João Pedro,Brazil,no,no
+BRA17,Matheus Cunha,Brazil,no,no
+BRA18,Gabriel Martinelli,Brazil,no,no
+BRA19,Raphinha,Brazil,no,no
+BRA20,Estévão,Brazil,no,no
+MAR1,Team Logo,Morocco,yes,no
+MAR2,Yassine Bounou,Morocco,no,no
+MAR3,Munir El Kajoui,Morocco,no,no
+MAR4,Achraf Hakimi,Morocco,no,no
+MAR5,Noussair Mazraoui,Morocco,no,no
+MAR6,Nayef Aguerd,Morocco,no,no
+MAR7,Roman Saiss,Morocco,no,no
+MAR8,Jawad El Yamio,Morocco,no,no
+MAR9,Adam Masina,Morocco,no,no
+MAR10,Sofyan Amrabat,Morocco,no,no
+MAR11,Azzedine Ounahi,Morocco,no,no
+MAR12,Eliesse Ben Seghir,Morocco,no,no
+MAR13,Team Photo,Morocco,no,no
+MAR14,Bilal El Khannouss,Morocco,no,no
+MAR15,Ismael Saibari,Morocco,no,no
+MAR16,Youssef En-Nesyri,Morocco,no,no
+MAR17,Abde Ezzalzouli,Morocco,no,no
+MAR18,Soufiane Rahimi,Morocco,no,no
+MAR19,Brahim Diaz,Morocco,no,no
+MAR20,Ayoub El Kaabi,Morocco,no,no
+HAI1,Team Logo,Haiti,yes,no
+HAI2,Johny Placide,Haiti,no,no
+HAI3,Carlens Arcus,Haiti,no,no
+HAI4,Martin Expérience,Haiti,no,no
+HAI5,Jean-Kevin Duverne,Haiti,no,no
+HAI6,Ricardo Adé,Haiti,no,no
+HAI7,Duke Lacroix,Haiti,no,no
+HAI8,Garven Metusala,Haiti,no,no
+HAI9,Hannes Delcroix,Haiti,no,no
+HAI10,Leverton Pierre,Haiti,no,no
+HAI11,Danley Jean Jacques,Haiti,no,no
+HAI12,Jean-Ricner Bellegarde,Haiti,no,no
+HAI13,Team Photo,Haiti,no,no
+HAI14,Christopher Attys,Haiti,no,no
+HAI15,Derrick Etienne Jr,Haiti,no,no
+HAI16,Josue Casimir,Haiti,no,no
+HAI17,Ruben Providence,Haiti,no,no
+HAI18,Duckens Nazon,Haiti,no,no
+HAI19,Louicius Deedson,Haiti,no,no
+HAI20,Frantzdy Pierrot,Haiti,no,no
+SCO1,Team Logo,Scotland,yes,no
+SCO2,Angus Gunn,Scotland,no,no
+SCO3,Jack Hendry,Scotland,no,no
+SCO4,Kieran Tierney,Scotland,no,no
+SCO5,Aaron Hickey,Scotland,no,no
+SCO6,Andrew Robertson,Scotland,no,no
+SCO7,Scott McKenna,Scotland,no,no
+SCO8,John Souttar,Scotland,no,no
+SCO9,Anthony Ralston,Scotland,no,no
+SCO10,Grant Hanley,Scotland,no,no
+SCO11,Scott McTominay,Scotland,no,no
+SCO12,Billy Gilmour,Scotland,no,no
+SCO13,Team Photo,Scotland,no,no
+SCO14,Lewis Ferguson,Scotland,no,no
+SCO15,Ryan Christie,Scotland,no,no
+SCO16,Kenny McLean,Scotland,no,no
+SCO17,John McGinn,Scotland,no,no
+SCO18,Lyndon Dykes,Scotland,no,no
+SCO19,Che Adams,Scotland,no,no
+SCO20,Ben Gannon-Doak,Scotland,no,no
+USA1,Team Logo,USA,yes,no
+USA2,Math Freese,USA,no,no
+USA3,Chris Richards,USA,no,no
+USA4,Tim Ream,USA,no,no
+USA5,Mark McKenzie,USA,no,no
+USA6,Alex Freeman,USA,no,no
+USA7,Antonee Robinson,USA,no,no
+USA8,Tyler Adams,USA,no,no
+USA9,Tanner Tessmann,USA,no,no
+USA10,Weston McKenny,USA,no,no
+USA11,Christian Roldan,USA,no,no
+USA12,Timothy Weah,USA,no,no
+USA13,Team Photo,USA,no,no
+USA14,Diego Luna,USA,no,no
+USA15,Malik Tillman,USA,no,no
+USA16,Christian Pulisic,USA,no,no
+USA17,Brenden Aaronson,USA,no,no
+USA18,Ricardo Pepi,USA,no,no
+USA19,Haji Wright,USA,no,no
+USA20,Folarin Balogun,USA,no,no
+PAR1,Team Logo,Paraguay,yes,no
+PAR2,Roberto Fernandez,Paraguay,no,no
+PAR3,Orlando Gill,Paraguay,no,no
+PAR4,Gustavo Gomez,Paraguay,no,no
+PAR5,Fabián Balbuena,Paraguay,no,no
+PAR6,Juan José Cáceres,Paraguay,no,no
+PAR7,Omar Alderete,Paraguay,no,no
+PAR8,Junior Alonso,Paraguay,no,no
+PAR9,Mathías Villasanti,Paraguay,no,no
+PAR10,Diego Gomez,Paraguay,no,no
+PAR11,Damián Bobadilla,Paraguay,no,no
+PAR12,Andres Cubas,Paraguay,no,no
+PAR13,Team Photo,Paraguay,no,no
+PAR14,Matias Galarza Fonda,Paraguay,no,no
+PAR15,Julio Enciso,Paraguay,no,no
+PAR16,Alejandro Romero Gamarra,Paraguay,no,no
+PAR17,Miguel Almirón,Paraguay,no,no
+PAR18,Ramon Sosa,Paraguay,no,no
+PAR19,Angel Romero,Paraguay,no,no
+PAR20,Antonio Sanabria,Paraguay,no,no
+AUS1,Team Logo,Australia,yes,no
+AUS2,Mathew Ryan,Australia,no,no
+AUS3,Joe Gauci,Australia,no,no
+AUS4,Harry Souttar,Australia,no,no
+AUS5,Alessandro Circati,Australia,no,no
+AUS6,Jordan Bos,Australia,no,no
+AUS7,Aziz Behich,Australia,no,no
+AUS8,Cameron Burgess,Australia,no,no
+AUS9,Lewis Miller,Australia,no,no
+AUS10,Milos Degenek,Australia,no,no
+AUS11,Jackson Irvine,Australia,no,no
+AUS12,Riley McGree,Australia,no,no
+AUS13,Team Photo,Australia,no,no
+AUS14,Aiden O'Neill,Australia,no,no
+AUS15,Connor Metcalfe,Australia,no,no
+AUS16,Patrick Yazbek,Australia,no,no
+AUS17,Craig Goodwin,Australia,no,no
+AUS18,Kusini Vengi,Australia,no,no
+AUS19,Nestory Irankunda,Australia,no,no
+AUS20,Mohamed Touré,Australia,no,no
+TUR1,Team Logo,Türkiye,yes,no
+TUR2,Ugurcan Cakir,Türkiye,no,no
+TUR3,Mert Muldur,Türkiye,no,no
+TUR4,Zeki Celik,Türkiye,no,no
+TUR5,Abdulkerim Bardakci,Türkiye,no,no
+TUR6,Caglar Soyuncu,Türkiye,no,no
+TUR7,Merih Demiral,Türkiye,no,no
+TUR8,Ferdi Kadioglu,Türkiye,no,no
+TUR9,Kaan Ayhan,Türkiye,no,no
+TUR10,Ismail Yuksek,Türkiye,no,no
+TUR11,Hakan Calhanoglu,Türkiye,no,no
+TUR12,Orkun Kokcu,Türkiye,no,no
+TUR13,Team Photo,Türkiye,no,no
+TUR14,Arda Guler,Türkiye,no,no
+TUR15,Irfan Can Kahveci,Türkiye,no,no
+TUR16,Yunus Akgun,Türkiye,no,no
+TUR17,Can Uzun,Türkiye,no,no
+TUR18,Baris Alper Yilmaz,Türkiye,no,no
+TUR19,Kerem Akturkoglu,Türkiye,no,no
+TUR20,Kenan Yildiz,Türkiye,no,no
+GER1,Team Logo,Germany,yes,no
+GER2,Marc-André ter Stegen,Germany,no,no
+GER3,Jonathan Tah,Germany,no,no
+GER4,David Raum,Germany,no,no
+GER5,Nico Schlotterbeck,Germany,no,no
+GER6,Antonio Rüdiger,Germany,no,no
+GER7,Waldemar Anton,Germany,no,no
+GER8,Ridle Baku,Germany,no,no
+GER9,Maximilian Mittelstadt,Germany,no,no
+GER10,Joshua Kimmich,Germany,no,no
+GER11,Florian Wirtz,Germany,no,no
+GER12,Felix Nmecha,Germany,no,no
+GER13,Team Photo,Germany,no,no
+GER14,Leon Goretzka,Germany,no,no
+GER15,Jamal Musiala,Germany,no,no
+GER16,Serge Gnabry,Germany,no,no
+GER17,Kai Havertz,Germany,no,no
+GER18,Leroy Sane,Germany,no,no
+GER19,Karim Adeyemi,Germany,no,no
+GER20,Nick Woltemade,Germany,no,no
+CUW1,Team Logo,Curaçao,yes,no
+CUW2,Eloy Room,Curaçao,no,no
+CUW3,Armando Obispo,Curaçao,no,no
+CUW4,Sherel Floranus,Curaçao,no,no
+CUW5,Jurien Gaari,Curaçao,no,no
+CUW6,Joshua Brenet,Curaçao,no,no
+CUW7,Roshon Van Eijma,Curaçao,no,no
+CUW8,Shurandy Sambo,Curaçao,no,no
+CUW9,Livano Comenencia,Curaçao,no,no
+CUW10,Godfried Roemeratoe,Curaçao,no,no
+CUW11,Juninho Bacuna,Curaçao,no,no
+CUW12,Leandro Bacuna,Curaçao,no,no
+CUW13,Team Photo,Curaçao,no,no
+CUW14,Tahith Chong,Curaçao,no,no
+CUW15,Kenji Gorre,Curaçao,no,no
+CUW16,Jearl Margaritha,Curaçao,no,no
+CUW17,Jurgen Locadia,Curaçao,no,no
+CUW18,Jeremy Antonisse,Curaçao,no,no
+CUW19,Gervane Kastaneer,Curaçao,no,no
+CUW20,Sontje Hansen,Curaçao,no,no
+CIV1,Team Logo,Ivory Coast,yes,no
+CIV2,Yahia Fofana,Ivory Coast,no,no
+CIV3,Ghislain Konan,Ivory Coast,no,no
+CIV4,Wilfried Singo,Ivory Coast,no,no
+CIV5,Odilon Kossounou,Ivory Coast,no,no
+CIV6,Evan Ndicka,Ivory Coast,no,no
+CIV7,Willy Boly,Ivory Coast,no,no
+CIV8,Emmanuel Agbadou,Ivory Coast,no,no
+CIV9,Ousmane Diomande,Ivory Coast,no,no
+CIV10,Franck Kessie,Ivory Coast,no,no
+CIV11,Seko Fofana,Ivory Coast,no,no
+CIV12,Ibrahim Sangare,Ivory Coast,no,no
+CIV13,Team Photo,Ivory Coast,no,no
+CIV14,Jean-Philippe Gbamin,Ivory Coast,no,no
+CIV15,Amad Diallo,Ivory Coast,no,no
+CIV16,Sébastien Haller,Ivory Coast,no,no
+CIV17,Simon Adingra,Ivory Coast,no,no
+CIV18,Yan Diomande,Ivory Coast,no,no
+CIV19,Evann Guessand,Ivory Coast,no,no
+CIV20,Oumar Diakite,Ivory Coast,no,no
+ECU1,Team Logo,Ecuador,yes,no
+ECU2,Hernán Galíndez,Ecuador,no,no
+ECU3,Gonzalo Valle,Ecuador,no,no
+ECU4,Piero Hincapié,Ecuador,no,no
+ECU5,Pervis Estupiñán,Ecuador,no,no
+ECU6,Willian Pacho,Ecuador,no,no
+ECU7,Ángelo Preciado,Ecuador,no,no
+ECU8,Joel Ordóñez,Ecuador,no,no
+ECU9,Moises Caicedo,Ecuador,no,no
+ECU10,Alan Franco,Ecuador,no,no
+ECU11,Kendry Paez,Ecuador,no,no
+ECU12,Pedro Vite,Ecuador,no,no
+ECU13,Team Photo,Ecuador,no,no
+ECU14,John Veboah,Ecuador,no,no
+ECU15,Leonardo Campana,Ecuador,no,no
+ECU16,Gonzalo Plata,Ecuador,no,no
+ECU17,Nilson Angulo,Ecuador,no,no
+ECU18,Alan Minda,Ecuador,no,no
+ECU19,Kevin Rodriguez,Ecuador,no,no
+ECU20,Enner Valencia,Ecuador,no,no
+NED1,Team Logo,Netherlands,yes,no
+NED2,Bart Verbruggen,Netherlands,no,no
+NED3,Virgil van Dijk,Netherlands,no,no
+NED4,Micky van de Ven,Netherlands,no,no
+NED5,Jurrien Timber,Netherlands,no,no
+NED6,Denzel Dumfries,Netherlands,no,no
+NED7,Nathan Aké,Netherlands,no,no
+NED8,Jeremie Frimpong,Netherlands,no,no
+NED9,Jan Paul van Hecke,Netherlands,no,no
+NED10,Tijjani Reijnders,Netherlands,no,no
+NED11,Ryan Gravenberch,Netherlands,no,no
+NED12,Teun Koopmeiners,Netherlands,no,no
+NED13,Team Photo,Netherlands,no,no
+NED14,Frenkie de Jong,Netherlands,no,no
+NED15,Xavi Simons,Netherlands,no,no
+NED16,Justin Kluivert,Netherlands,no,no
+NED17,Memphis Depay,Netherlands,no,no
+NED18,Donyell Malen,Netherlands,no,no
+NED19,Wout Weghorst,Netherlands,no,no
+NED20,Cody Gakpo,Netherlands,no,no
+JPN1,Team Logo,Japan,yes,no
+JPN2,Zion Suzuki,Japan,no,no
+JPN3,Henry Heroki Mochizuki,Japan,no,no
+JPN4,Ayumu Seko,Japan,no,no
+JPN5,Junnosuke Suzuki,Japan,no,no
+JPN6,Shogo Taniguchi,Japan,no,no
+JPN7,Tsuyoshi Watanabe,Japan,no,no
+JPN8,Kaishu Sano,Japan,no,no
+JPN9,Yuki Soma,Japan,no,no
+JPN10,Ao Tanaka,Japan,no,no
+JPN11,Daichi Kamada,Japan,no,no
+JPN12,Takefusa Kubo,Japan,no,no
+JPN13,Team Photo,Japan,no,no
+JPN14,Ritsu Doan,Japan,no,no
+JPN15,Keito Nakamura,Japan,no,no
+JPN16,Takumi Minamino,Japan,no,no
+JPN17,Shuto Machino,Japan,no,no
+JPN18,Junya Ito,Japan,no,no
+JPN19,Koki Ogawa,Japan,no,no
+JPN20,Ayase Ueda,Japan,no,no
+SWE1,Team Logo,Sweden,yes,no
+SWE2,Victor Johansson,Sweden,no,no
+SWE3,Isak Hien,Sweden,no,no
+SWE4,Gabriel Gudmundsson,Sweden,no,no
+SWE5,Emil Holm,Sweden,no,no
+SWE6,Victor Nilsson Lindelöf,Sweden,no,no
+SWE7,Gustaf Lagerbielke,Sweden,no,no
+SWE8,Lucas Bergvall,Sweden,no,no
+SWE9,Hugo Larsson,Sweden,no,no
+SWE10,Jesper Karlström,Sweden,no,no
+SWE11,Yasin Ayari,Sweden,no,no
+SWE12,Mattias Svanberg,Sweden,no,no
+SWE13,Team Photo,Sweden,no,no
+SWE14,Daniel Svensson,Sweden,no,no
+SWE15,Ken Sema,Sweden,no,no
+SWE16,Roony Bardghji,Sweden,no,no
+SWE17,Dejan Kulusevski,Sweden,no,no
+SWE18,Anthony Elanga,Sweden,no,no
+SWE19,Alexander Isak,Sweden,no,no
+SWE20,Viktor Gyökeres,Sweden,no,no
+TUN1,Team Logo,Tunisia,yes,no
+TUN2,Bechir Ben Said,Tunisia,no,no
+TUN3,Aymen Dahmen,Tunisia,no,no
+TUN4,Yan Valery,Tunisia,no,no
+TUN5,Montassar Talbi,Tunisia,no,no
+TUN6,Yassine Meriah,Tunisia,no,no
+TUN7,Ali Abdi,Tunisia,no,no
+TUN8,Dylan Bronn,Tunisia,no,no
+TUN9,Ellyes Skhiri,Tunisia,no,no
+TUN10,Aissa Laidouni,Tunisia,no,no
+TUN11,Ferjani Sassi,Tunisia,no,no
+TUN12,Mohamed Ali Ben Romdhane,Tunisia,no,no
+TUN13,Team Photo,Tunisia,no,no
+TUN14,Hannibal Mejbri,Tunisia,no,no
+TUN15,Elias Achouri,Tunisia,no,no
+TUN16,Elias Saad,Tunisia,no,no
+TUN17,Hazem Mastouri,Tunisia,no,no
+TUN18,Ismael Gharbi,Tunisia,no,no
+TUN19,Sayfallah Ltaief,Tunisia,no,no
+TUN20,Naim Sliti,Tunisia,no,no
+BEL1,Team Logo,Belgium,yes,no
+BEL2,Thibaut Courtois,Belgium,no,no
+BEL3,Arthur Theate,Belgium,no,no
+BEL4,Timothy Castagne,Belgium,no,no
+BEL5,Zeno Debast,Belgium,no,no
+BEL6,Brandon Mechele,Belgium,no,no
+BEL7,Maxim De Cuyper,Belgium,no,no
+BEL8,Thomas Meunier,Belgium,no,no
+BEL9,Youri Tielemans,Belgium,no,no
+BEL10,Amadou Onana,Belgium,no,no
+BEL11,Nicolas Raskin,Belgium,no,no
+BEL12,Alexis Saelemaekers,Belgium,no,no
+BEL13,Team Photo,Belgium,no,no
+BEL14,Hans Vanaken,Belgium,no,no
+BEL15,Kevin De Bruyne,Belgium,no,no
+BEL16,Jérémy Doku,Belgium,no,no
+BEL17,Charles De Ketelaere,Belgium,no,no
+BEL18,Leandro Trossard,Belgium,no,no
+BEL19,Loïs Openda,Belgium,no,no
+BEL20,Romelu Lukaku,Belgium,no,no
+EGY1,Team Logo,Egypt,yes,no
+EGY2,Mohamed El Shenawy,Egypt,no,no
+EGY3,Mohamed Hany,Egypt,no,no
+EGY4,Mohamed Hamdy,Egypt,no,no
+EGY5,Yasser Ibrahim,Egypt,no,no
+EGY6,Khaled Sobhi,Egypt,no,no
+EGY7,Ramy Rabia,Egypt,no,no
+EGY8,Hossam Abdelmaguid,Egypt,no,no
+EGY9,Ahmed Fatouh,Egypt,no,no
+EGY10,Marwan Attia,Egypt,no,no
+EGY11,Zizo,Egypt,no,no
+EGY12,Hamdy Fathy,Egypt,no,no
+EGY13,Team Photo,Egypt,no,no
+EGY14,Mohamed Lasheen,Egypt,no,no
+EGY15,Emam Ashour,Egypt,no,no
+EGY16,Osama Faisal,Egypt,no,no
+EGY17,Mohamed Salah,Egypt,no,no
+EGY18,Mostafa Mohamed,Egypt,no,no
+EGY19,Trezeguet,Egypt,no,no
+EGY20,Omar Marmoush,Egypt,no,no
+IRN1,Team Logo,Iran,yes,no
+IRN2,Alireza Beiranvand,Iran,no,no
+IRN3,Morteza Pouraliganji,Iran,no,no
+IRN4,Ehsan Hajsafi,Iran,no,no
+IRN5,Milad Mohammadi,Iran,no,no
+IRN6,Shojae Khalilzadeh,Iran,no,no
+IRN7,Ramin Rezaeian,Iran,no,no
+IRN8,Hossein Kanaani,Iran,no,no
+IRN9,Sadegh Moharrami,Iran,no,no
+IRN10,Saleh Hardani,Iran,no,no
+IRN11,Saeed Ezatolahi,Iran,no,no
+IRN12,Saman Ghoddos,Iran,no,no
+IRN13,Team Photo,Iran,no,no
+IRN14,Omid Noorafkan,Iran,no,no
+IRN15,Roozbeh Cheshmi,Iran,no,no
+IRN16,Mohammad Mohebi,Iran,no,no
+IRN17,Sardar Azmoun,Iran,no,no
+IRN18,Mehdi Taremi,Iran,no,no
+IRN19,Alireza Jahanbakhsh,Iran,no,no
+IRN20,Ali Gholizadeh,Iran,no,no
+NZL1,Team Logo,New Zealand,yes,no
+NZL2,Max Crocombe Payne,New Zealand,no,no
+NZL3,Alex Paulsen,New Zealand,no,no
+NZL4,Michael Boxall,New Zealand,no,no
+NZL5,Liberato Cacace,New Zealand,no,no
+NZL6,Tim Payne,New Zealand,no,no
+NZL7,Tyler Bindon,New Zealand,no,no
+NZL8,Francis de Vries,New Zealand,no,no
+NZL9,Finn Surman,New Zealand,no,no
+NZL10,Joe Bell,New Zealand,no,no
+NZL11,Sarpreet Singh,New Zealand,no,no
+NZL12,Ryan Thomas,New Zealand,no,no
+NZL13,Team Photo,New Zealand,no,no
+NZL14,Matthew Garbett,New Zealand,no,no
+NZL15,Marko Stamenić,New Zealand,no,no
+NZL16,Ben Old,New Zealand,no,no
+NZL17,Chris Wood,New Zealand,no,no
+NZL18,Elijah Just,New Zealand,no,no
+NZL19,Callum McCowatt,New Zealand,no,no
+NZL20,Kosta Barbarouses,New Zealand,no,no
+ESP1,Team Logo,Spain,yes,no
+ESP2,Unai Simon,Spain,no,no
+ESP3,Robin Le Normand,Spain,no,no
+ESP4,Aymeric Laporte,Spain,no,no
+ESP5,Dean Huijsen,Spain,no,no
+ESP6,Pedro Porro,Spain,no,no
+ESP7,Dani Carvajal,Spain,no,no
+ESP8,Marc Cucurella,Spain,no,no
+ESP9,Martín Zubimendi,Spain,no,no
+ESP10,Rodri,Spain,no,no
+ESP11,Pedri,Spain,no,no
+ESP12,Fabian Ruiz,Spain,no,no
+ESP13,Team Photo,Spain,no,no
+ESP14,Mikel Merino,Spain,no,no
+ESP15,Lamine Yamal,Spain,no,no
+ESP16,Dani Olmo,Spain,no,no
+ESP17,Nico Williams,Spain,no,no
+ESP18,Ferran Torres,Spain,no,no
+ESP19,Álvaro Morata,Spain,no,no
+ESP20,Mikel Oyarzabal,Spain,no,no
+CPV1,Team Logo,Cape Verde,yes,no
+CPV2,Vozinha,Cape Verde,no,no
+CPV3,Logan Costa,Cape Verde,no,no
+CPV4,Pico,Cape Verde,no,no
+CPV5,Diney,Cape Verde,no,no
+CPV6,Steven Moreira,Cape Verde,no,no
+CPV7,Wagner Pina,Cape Verde,no,no
+CPV8,Joao Paulo,Cape Verde,no,no
+CPV9,Yannick Semedo,Cape Verde,no,no
+CPV10,Kevin Pina,Cape Verde,no,no
+CPV11,Patrick Andrade,Cape Verde,no,no
+CPV12,Jamiro Monteiro,Cape Verde,no,no
+CPV13,Team Photo,Cape Verde,no,no
+CPV14,Deroy Duarte,Cape Verde,no,no
+CPV15,Garry Rodrigues,Cape Verde,no,no
+CPV16,Jovane Cabral,Cape Verde,no,no
+CPV17,Ryan Mendes,Cape Verde,no,no
+CPV18,Dailon Livramento,Cape Verde,no,no
+CPV19,Willy Semedo,Cape Verde,no,no
+CPV20,Bebe,Cape Verde,no,no
+KSA1,Team Logo,Saudi Arabia,yes,no
+KSA2,Nawaf Alaqidi,Saudi Arabia,no,no
+KSA3,Abdulrahman Al-Sanbi,Saudi Arabia,no,no
+KSA4,Saud Abdulhamid,Saudi Arabia,no,no
+KSA5,Nawaf Bouwashl,Saudi Arabia,no,no
+KSA6,Jihad Thakri,Saudi Arabia,no,no
+KSA7,Moteb Al-Harbi,Saudi Arabia,no,no
+KSA8,Hassan Altambakti,Saudi Arabia,no,no
+KSA9,Musab Aljuwayr,Saudi Arabia,no,no
+KSA10,Ziyad Aljohani,Saudi Arabia,no,no
+KSA11,Abdullah Alkhaibari,Saudi Arabia,no,no
+KSA12,Nasser Aldawsari,Saudi Arabia,no,no
+KSA13,Team Photo,Saudi Arabia,no,no
+KSA14,Saleh Abu Alshamat,Saudi Arabia,no,no
+KSA15,Marwan Alsahafi,Saudi Arabia,no,no
+KSA16,Salem Aldawsari,Saudi Arabia,no,no
+KSA17,Abdulrahman Al-Aboud,Saudi Arabia,no,no
+KSA18,Feras Akbrikan,Saudi Arabia,no,no
+KSA19,Saleh Alshehri,Saudi Arabia,no,no
+KSA20,Abdullah Al-Hamdan,Saudi Arabia,no,no
+URU1,Team Logo,Uruguay,yes,no
+URU2,Sergio Rochet,Uruguay,no,no
+URU3,Santiago Mele,Uruguay,no,no
+URU4,Ronald Araujo,Uruguay,no,no
+URU5,José María Giménez,Uruguay,no,no
+URU6,Sebastian Caceres,Uruguay,no,no
+URU7,Mathias Olivera,Uruguay,no,no
+URU8,Guillermo Varela,Uruguay,no,no
+URU9,Nahitan Nandez,Uruguay,no,no
+URU10,Federico Valverde,Uruguay,no,no
+URU11,Giorgian De Arrascaeta,Uruguay,no,no
+URU12,Rodrigo Bentancur,Uruguay,no,no
+URU13,Team Photo,Uruguay,no,no
+URU14,Manuel Ugarte,Uruguay,no,no
+URU15,Nicolás de la Cruz,Uruguay,no,no
+URU16,Maxi Araujo,Uruguay,no,no
+URU17,Darwin Núñez,Uruguay,no,no
+URU18,Federico Viñas,Uruguay,no,no
+URU19,Rodrigo Aguirre,Uruguay,no,no
+URU20,Facundo Pellistri,Uruguay,no,no
+FRA1,Team Logo,France,yes,no
+FRA2,Mike Maignan,France,no,no
+FRA3,Theo Hernandez,France,no,no
+FRA4,William Saliba,France,no,no
+FRA5,Jules Kounde,France,no,no
+FRA6,Ibrahima Konate,France,no,no
+FRA7,Dayot Upamecano,France,no,no
+FRA8,Lucas Digne,France,no,no
+FRA9,Aurélien Tchouaméni,France,no,no
+FRA10,Eduardo Camavinga,France,no,no
+FRA11,Manu Kone,France,no,no
+FRA12,Adrien Rabiot,France,no,no
+FRA13,Team Photo,France,no,no
+FRA14,Michael Olise,France,no,no
+FRA15,Ousmane Dembele,France,no,no
+FRA16,Bradley Barcola,France,no,no
+FRA17,Désiré Doué,France,no,no
+FRA18,Kingsley Coman,France,no,no
+FRA19,Hugo Ekitike,France,no,no
+FRA20,Kylian Mbappe,France,no,no
+SEN1,Team Logo,Senegal,yes,no
+SEN2,Edouard Mendy,Senegal,no,no
+SEN3,Yehvann Diouf,Senegal,no,no
+SEN4,Moussa Niakhaté,Senegal,no,no
+SEN5,Abdoulaye Seck,Senegal,no,no
+SEN6,Ismail Jakobs,Senegal,no,no
+SEN7,El Hadji Malick Diouf,Senegal,no,no
+SEN8,Kalidou Koulibaly,Senegal,no,no
+SEN9,Idrissa Gana Gueye,Senegal,no,no
+SEN10,Pape Matar Sarr,Senegal,no,no
+SEN11,Pape Gueye,Senegal,no,no
+SEN12,Habib Diarra,Senegal,no,no
+SEN13,Team Photo,Senegal,no,no
+SEN14,Lamine Camara,Senegal,no,no
+SEN15,Sadio Mane,Senegal,no,no
+SEN16,Ismaïla Sarr,Senegal,no,no
+SEN17,Boulaye Dia,Senegal,no,no
+SEN18,Iliman Ndiaye,Senegal,no,no
+SEN19,Nicolas Jackson,Senegal,no,no
+SEN20,Krepin Diatta,Senegal,no,no
+IRQ1,Team Logo,Iraq,yes,no
+IRQ2,Jalal Hassan,Iraq,no,no
+IRQ3,Rebin Sulaka,Iraq,no,no
+IRQ4,Hussein Ali,Iraq,no,no
+IRQ5,Akam Hashem,Iraq,no,no
+IRQ6,Merchas Doski,Iraq,no,no
+IRQ7,Zaid Tahseen,Iraq,no,no
+IRQ8,Manaf Younis,Iraq,no,no
+IRQ9,Zidane Iqbal,Iraq,no,no
+IRQ10,Amir Al-Ammari,Iraq,no,no
+IRQ11,Ibrahim Bavesh,Iraq,no,no
+IRQ12,Ali Jasim,Iraq,no,no
+IRQ13,Team Photo,Iraq,no,no
+IRQ14,Youssef Amyn,Iraq,no,no
+IRQ15,Aimar Sher,Iraq,no,no
+IRQ16,Marko Farji,Iraq,no,no
+IRQ17,Osama Rashid,Iraq,no,no
+IRQ18,Ali Al-Hamadi,Iraq,no,no
+IRQ19,Aymen Hussein,Iraq,no,no
+IRQ20,Mohanad Ali,Iraq,no,no
+NOR1,Team Logo,Norway,yes,no
+NOR2,Orjan Nyland,Norway,no,no
+NOR3,Julian Ryerson,Norway,no,no
+NOR4,Leo Ostigård,Norway,no,no
+NOR5,Kristoffer Vassbakk Ajer,Norway,no,no
+NOR6,Marcus Holmgren Pedersen,Norway,no,no
+NOR7,David Møller Wolfe,Norway,no,no
+NOR8,Torbjørn Heggem,Norway,no,no
+NOR9,Morten Thorsby,Norway,no,no
+NOR10,Martin Ødegaard,Norway,no,no
+NOR11,Sander Berge,Norway,no,no
+NOR12,Andreas Schjelderup,Norway,no,no
+NOR13,Team Photo,Norway,no,no
+NOR14,Patrick Berg,Norway,no,no
+NOR15,Erling Haaland,Norway,no,no
+NOR16,Alexander Sørloth,Norway,no,no
+NOR17,Aron Dønnum,Norway,no,no
+NOR18,Jorgen Strand Larsen,Norway,no,no
+NOR19,Antonio Nusa,Norway,no,no
+NOR20,Oscar Bobb,Norway,no,no
+ARG1,Team Logo,Argentina,yes,no
+ARG2,Emiliano Martinez,Argentina,no,no
+ARG3,Nahuel Molina,Argentina,no,no
+ARG4,Cristian Romero,Argentina,no,no
+ARG5,Nicolas Otamendi,Argentina,no,no
+ARG6,Nicolas Tagliafico,Argentina,no,no
+ARG7,Leonardo Balerdi,Argentina,no,no
+ARG8,Enzo Fernandez,Argentina,no,no
+ARG9,Alexis Mac Allister,Argentina,no,no
+ARG10,Rodrigo De Paul,Argentina,no,no
+ARG11,Exequiel Palacios,Argentina,no,no
+ARG12,Leandro Paredes,Argentina,no,no
+ARG13,Team Photo,Argentina,no,no
+ARG14,Nico Paz,Argentina,no,no
+ARG15,Franco Mastantuono,Argentina,no,no
+ARG16,Nico Gonzalez,Argentina,no,no
+ARG17,Lionel Messi,Argentina,no,no
+ARG18,Lautaro Martinez,Argentina,no,no
+ARG19,Julian Alvarez,Argentina,no,no
+ARG20,Giuliano Simeone,Argentina,no,no
+ALG1,Team Logo,Algeria,yes,no
+ALG2,Alexis Guendouz,Algeria,no,no
+ALG3,Ramy Bensebaini,Algeria,no,no
+ALG4,Youcef Atal,Algeria,no,no
+ALG5,Rayan Aït-Nouri,Algeria,no,no
+ALG6,Mohamed Amine Tougai,Algeria,no,no
+ALG7,Aïssa Mandi,Algeria,no,no
+ALG8,Ismael Bennacer,Algeria,no,no
+ALG9,Houssem Aquar,Algeria,no,no
+ALG10,Hicham Boudaoui,Algeria,no,no
+ALG11,Ramiz Zerrouki,Algeria,no,no
+ALG12,Nabil Bentalab,Algeria,no,no
+ALG13,Team Photo,Algeria,no,no
+ALG14,Farés Chaibi,Algeria,no,no
+ALG15,Riyad Mahrez,Algeria,no,no
+ALG16,Said Benrahma,Algeria,no,no
+ALG17,Anis Hadj Moussa,Algeria,no,no
+ALG18,Amine Gouiri,Algeria,no,no
+ALG19,Baghdad Bounedjah,Algeria,no,no
+ALG20,Mohammed Amoura,Algeria,no,no
+AUT1,Team Logo,Austria,yes,no
+AUT2,Alexander Schlager,Austria,no,no
+AUT3,Patrick Pentz,Austria,no,no
+AUT4,David Alaba,Austria,no,no
+AUT5,Kevin Danso,Austria,no,no
+AUT6,Philipp Lienhart,Austria,no,no
+AUT7,Stefan Posch,Austria,no,no
+AUT8,Phillipp Mwene,Austria,no,no
+AUT9,Alexander Prass,Austria,no,no
+AUT10,Xaver Schlager,Austria,no,no
+AUT11,Marcel Sabitzer,Austria,no,no
+AUT12,Konrad Laimer,Austria,no,no
+AUT13,Team Photo,Austria,no,no
+AUT14,Florian Grillitsch,Austria,no,no
+AUT15,Nicolas Seiwald,Austria,no,no
+AUT16,Romano Schmid,Austria,no,no
+AUT17,Patrick Wimmer,Austria,no,no
+AUT18,Christoph Baumgartner,Austria,no,no
+AUT19,Michael Gregoritsch,Austria,no,no
+AUT20,Marko Arnautović,Austria,no,no
+JOR1,Team Logo,Jordan,yes,no
+JOR2,Yazeed Abulaila,Jordan,no,no
+JOR3,Ihsan Haddad,Jordan,no,no
+JOR4,Mohammad Abu Hashish,Jordan,no,no
+JOR5,Yazan Al-Arab,Jordan,no,no
+JOR6,Abdallah Nasib,Jordan,no,no
+JOR7,Saleem Obaid,Jordan,no,no
+JOR8,Mohammad Abualnadi,Jordan,no,no
+JOR9,Ibrahim Saadeh,Jordan,no,no
+JOR10,Nizar Al-Rashdan,Jordan,no,no
+JOR11,Noor Al-Rawabdeh,Jordan,no,no
+JOR12,Mohannad Abu Taha,Jordan,no,no
+JOR13,Team Photo,Jordan,no,no
+JOR14,Amer Jamous,Jordan,no,no
+JOR15,Musa Al-Taamari,Jordan,no,no
+JOR16,Yazan Al-Naimat,Jordan,no,no
+JOR17,Mahmoud Al-Mardi,Jordan,no,no
+JOR18,Ali Olwan,Jordan,no,no
+JOR19,Mohammad Abu Zrayq,Jordan,no,no
+JOR20,Ibrahim Sabra,Jordan,no,no
+POR1,Team Logo,Portugal,yes,no
+POR2,Diogo Costa,Portugal,no,no
+POR3,Jose Sa,Portugal,no,no
+POR4,Ruben Dias,Portugal,no,no
+POR5,João Cancelo,Portugal,no,no
+POR6,Diogo Dalot,Portugal,no,no
+POR7,Nuno Mendes,Portugal,no,no
+POR8,Gonçalo Inácio,Portugal,no,no
+POR9,Bernardo Silva,Portugal,no,no
+POR10,Bruno Fernandes,Portugal,no,no
+POR11,Ruben Neves,Portugal,no,no
+POR12,Vitinha,Portugal,no,no
+POR13,Team Photo,Portugal,no,no
+POR14,João Neves,Portugal,no,no
+POR15,Cristiano Ronaldo,Portugal,no,no
+POR16,Francisco Trincao,Portugal,no,no
+POR17,João Felix,Portugal,no,no
+POR18,Gonçalo Ramos,Portugal,no,no
+POR19,Pedro Neto,Portugal,no,no
+POR20,Rafael Leão,Portugal,no,no
+COD1,Team Logo,Congo DR,yes,no
+COD2,Lionel Mpasi,Congo DR,no,no
+COD3,Aaron Wan-Bissaka,Congo DR,no,no
+COD4,Axel Tuanzebe,Congo DR,no,no
+COD5,Arthur Masuaku,Congo DR,no,no
+COD6,Chancel Mbemba,Congo DR,no,no
+COD7,Joris Kayembe,Congo DR,no,no
+COD8,Charles Pickel,Congo DR,no,no
+COD9,Ngal'ayel Mukau,Congo DR,no,no
+COD10,Edo Kayembe,Congo DR,no,no
+COD11,Samuel Moutoussamy,Congo DR,no,no
+COD12,Noah Sadiki,Congo DR,no,no
+COD13,Team Photo,Congo DR,no,no
+COD14,Théo Bongonda,Congo DR,no,no
+COD15,Meschak Elia,Congo DR,no,no
+COD16,Yoane Wissa,Congo DR,no,no
+COD17,Brian Cipenga,Congo DR,no,no
+COD18,Fiston Mayele,Congo DR,no,no
+COD19,Cédric Bakambu,Congo DR,no,no
+COD20,Nathanaël Mbuku,Congo DR,no,no
+UZB1,Team Logo,Uzbekistan,yes,no
+UZB2,Utkir Yusupov,Uzbekistan,no,no
+UZB3,Farrukh Savfiev,Uzbekistan,no,no
+UZB4,Sherzod Nasrullaev,Uzbekistan,no,no
+UZB5,Umar Eshmurodov,Uzbekistan,no,no
+UZB6,Husniddin Aliqulov,Uzbekistan,no,no
+UZB7,Rustamjon Ashurmatov,Uzbekistan,no,no
+UZB8,Khojiakbar Alijonov,Uzbekistan,no,no
+UZB9,Abdukodir Khusanov,Uzbekistan,no,no
+UZB10,Odiljon Hamrobekov,Uzbekistan,no,no
+UZB11,Otabek Shukurov,Uzbekistan,no,no
+UZB12,Jamshid Iskanderov,Uzbekistan,no,no
+UZB13,Team Photo,Uzbekistan,no,no
+UZB14,Azizbek Turgunboev,Uzbekistan,no,no
+UZB15,Khojimat Erkinov,Uzbekistan,no,no
+UZB16,Eldor Shomurodov,Uzbekistan,no,no
+UZB17,Oston Urunov,Uzbekistan,no,no
+UZB18,Jaloliddin Masharipov,Uzbekistan,no,no
+UZB19,Igor Sergeev,Uzbekistan,no,no
+UZB20,Abbosbek Fayzullaev,Uzbekistan,no,no
+COL1,Team Logo,Colombia,yes,no
+COL2,Camilo Vargas,Colombia,no,no
+COL3,David Ospina,Colombia,no,no
+COL4,Dávinson Sánchez,Colombia,no,no
+COL5,Yerry Mina,Colombia,no,no
+COL6,Daniel Munoz,Colombia,no,no
+COL7,Johan Mojica,Colombia,no,no
+COL8,Jhon Lucumí,Colombia,no,no
+COL9,Santiago Arias,Colombia,no,no
+COL10,Jefferson Lerma,Colombia,no,no
+COL11,Kevin Castaño,Colombia,no,no
+COL12,Richard Rios,Colombia,no,no
+COL13,Team Photo,Colombia,no,no
+COL14,James Rodriguez,Colombia,no,no
+COL15,Juan Fernando Quintero,Colombia,no,no
+COL16,Jorge Carrascal,Colombia,no,no
+COL17,Jon Arias,Colombia,no,no
+COL18,Jhon Cordova,Colombia,no,no
+COL19,Luis Suarez,Colombia,no,no
+COL20,Luis Diaz,Colombia,no,no
+ENG1,Team Logo,England,yes,no
+ENG2,Jordan Pickford,England,no,no
+ENG3,John Stones,England,no,no
+ENG4,Marc Guéhi,England,no,no
+ENG5,Ezri Konsa,England,no,no
+ENG6,Trent Alexander-Arnold,England,no,no
+ENG7,Reece James,England,no,no
+ENG8,Dan Burn,England,no,no
+ENG9,Jordan Henderson,England,no,no
+ENG10,Declan Rice,England,no,no
+ENG11,Jude Bellingham,England,no,no
+ENG12,Cole Palmer,England,no,no
+ENG13,Team Photo,England,no,no
+ENG14,Morgan Rogers,England,no,no
+ENG15,Anthony Gordon,England,no,no
+ENG16,Phil Foden,England,no,no
+ENG17,Bukayo Saka,England,no,no
+ENG18,Harry Kane,England,no,no
+ENG19,Marcus Rashford,England,no,no
+ENG20,Ollie Watkins,England,no,no
+CRO1,Team Logo,Croatia,yes,no
+CRO2,Dominik Livaković,Croatia,no,no
+CRO3,Duje Caleta-Car,Croatia,no,no
+CRO4,Josko Gvardiol,Croatia,no,no
+CRO5,Josip Stanišić,Croatia,no,no
+CRO6,Luka Vušković,Croatia,no,no
+CRO7,Josip Sutalo,Croatia,no,no
+CRO8,Kristijan Jakic,Croatia,no,no
+CRO9,Luka Modrić,Croatia,no,no
+CRO10,Mateo Kovacic,Croatia,no,no
+CRO11,Martin Baturina,Croatia,no,no
+CRO12,Lovro Majer,Croatia,no,no
+CRO13,Team Photo,Croatia,no,no
+CRO14,Mario Pasalic,Croatia,no,no
+CRO15,Petar Sucic,Croatia,no,no
+CRO16,Ivan Perišić,Croatia,no,no
+CRO17,Marco Pasalic,Croatia,no,no
+CRO18,Ante Budimir,Croatia,no,no
+CRO19,Andrej Kramarić,Croatia,no,no
+CRO20,Franjo Ivanovic,Croatia,no,no
+GHA1,Team Logo,Ghana,yes,no
+GHA2,Lawrence Ati Zigi,Ghana,no,no
+GHA3,Tariq Lamptey,Ghana,no,no
+GHA4,Mohammed Salisu,Ghana,no,no
+GHA5,Alidu Seidu,Ghana,no,no
+GHA6,Alexander Djiku,Ghana,no,no
+GHA7,Gideon Mensah,Ghana,no,no
+GHA8,Caleb Yirenkyi,Ghana,no,no
+GHA9,Abdul Issahaku Fatawu,Ghana,no,no
+GHA10,Thomas Partey,Ghana,no,no
+GHA11,Salis Abdul Samed,Ghana,no,no
+GHA12,Kamaldeen Sulemana,Ghana,no,no
+GHA13,Team Photo,Ghana,no,no
+GHA14,Mohammed Kudus,Ghana,no,no
+GHA15,Inaki Williams,Ghana,no,no
+GHA16,Jordan Ayew,Ghana,no,no
+GHA17,Andrew Ayew,Ghana,no,no
+GHA18,Joseph Paintsil,Ghana,no,no
+GHA19,Osman Bukari,Ghana,no,no
+GHA20,Antoine Semenyo,Ghana,no,no
+PAN1,Team Logo,Panama,yes,no
+PAN2,Orlando Mosquera,Panama,no,no
+PAN3,Luis Mejia,Panama,no,no
+PAN4,Fidel Escobar,Panama,no,no
+PAN5,Andres Andrade,Panama,no,no
+PAN6,Michael Amir Murillo,Panama,no,no
+PAN7,Eric Davis,Panama,no,no
+PAN8,Jose Cordoba,Panama,no,no
+PAN9,Cesar Blackman,Panama,no,no
+PAN10,Cristian Martinez,Panama,no,no
+PAN11,Aníbal Godoy,Panama,no,no
+PAN12,Adalberto Carrasquilla,Panama,no,no
+PAN13,Team Photo,Panama,no,no
+PAN14,Édgar Bárcenas,Panama,no,no
+PAN15,Carlos Harvey,Panama,no,no
+PAN16,Ismael Díaz,Panama,no,no
+PAN17,Jose Fajardo,Panama,no,no
+PAN18,Cecilio Waterman,Panama,no,no
+PAN19,Jose Luiz Rodriguez,Panama,no,no
+PAN20,Alberto Quintero,Panama,no,no
+FWC9,Italy 1934 - World Cup History,FIFA Museum,yes,no
+FWC10,Uruguay 1950 - World Cup History,FIFA Museum,yes,no
+FWC11,West Germany 1954 - World Cup History,FIFA Museum,yes,no
+FWC12,Brazil 1962 - World Cup History,FIFA Museum,yes,no
+FWC13,West Germany 1974 - World Cup History,FIFA Museum,yes,no
+FWC14,Argentina 1986 - World Cup History,FIFA Museum,yes,no
+FWC15,Brazil 1994 - World Cup History,FIFA Museum,yes,no
+FWC16,Brazil 2002 - World Cup History,FIFA Museum,yes,no
+FWC17,Italy 2006 - World Cup History,FIFA Museum,yes,no
+FWC18,Germany 2014 - World Cup History,FIFA Museum,yes,no
+FWC19,Argentina 2022 - World Cup History,FIFA Museum,yes,no
